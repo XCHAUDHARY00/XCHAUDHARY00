@@ -1,131 +1,55 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=a855f7&height=200&section=header&text=Raj%20Chaudhary&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlign=center" width="100%"/>
-</div>
-
-<div align="center">
-  <h3>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00d4ff&center=true&vCenter=true&width=900&lines=Backend+Developer+%7C+Python+%7C+Django;Django+REST+Framework+%7C+FastAPI;PostgreSQL+%7C+Redis+%7C+REST+APIs;React.js+%7C+Tailwind+CSS;Render+%7C+Vercel+%7C+API+Integration;Exploring+RAG+%26+Advanced+Backend" alt="Typing SVG" />
-  </h3>
-</div>
-
-<div align="center">
-  <a href="https://github.com/XCHAUDHARY00">
-    <img src="https://img.shields.io/badge/GitHub-XCHAUDHARY00-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
-  </a>
-  <a href="https://rajchaudhary.me">
-    <img src="https://img.shields.io/badge/Portfolio-rajchaudhary.me-a855f7?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio Badge"/>
-  </a>
-  <a href="https://github.com/XCHAUDHARY00?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-View%20All-ec4899?style=for-the-badge&logo=rocket&logoColor=white" alt="Projects Badge"/>
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:0F766E,100:0284C7&height=190&section=header&text=Raj%20Chaudhary&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="Raj Chaudhary"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&lines=Python+Backend+%7C+Applied+AI;LangChain+%7C+LangGraph+%7C+RAG;Django+REST+Framework+%7C+FastAPI;PostgreSQL+%7C+MongoDB+%7C+Docker;Build.+Test.+Learn.+Ship." alt="Animated skill headline"/>
+  <p><b>CSIT Undergraduate · Python Backend &amp; AI Engineering</b></p>
+  <a href="https://rajchaudhary.me"><img src="https://img.shields.io/badge/Portfolio-rajchaudhary.me-0F766E?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://github.com/XCHAUDHARY00?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 </div>
 
 ---
 
-## 🚀 About Me
+## About me
 
-<div align="left">
+I'm a third-year B.Tech Computer Science & IT student at Ajay Kumar Garg Engineering College, interested in building reliable Python backends and practical AI-powered applications. I have remote full-stack internship experience and enjoy taking projects from an idea through development, testing and deployment.
 
-**Backend Developer** | **Full-Stack Developer** | **API Architect**
+- **Backend:** REST APIs, authentication, databases, caching and background jobs.
+- **Applied AI:** LLM integration, RAG, structured outputs, stateful multi-agent workflows and testing.
+- **Cloud & tooling:** Docker, Git, GitHub Actions (basic CI/CD), AWS SES and DynamoDB (basic), Render and Vercel.
+- **Open to:** AI engineering, Python backend, full-stack and suitable cloud/DevOps internships.
 
-Serious software engineer specializing in building production-grade backend systems and scalable REST APIs.
+## Featured projects
 
-### What I Do:
-- 🔧 **Build REST APIs** with Django, Django REST Framework, and FastAPI
-- 🗄️ **Design data architecture** with PostgreSQL and Redis optimization
-- 🔗 **Connect frontend & backend** - React.js interfaces with robust APIs
-- 🚀 **Deploy applications** on Render and Vercel with clean pipelines
-- 🤖 **Explore AI/RAG** and advanced backend architecture patterns
+| Project | What it does | Stack |
+|---|---|---|
+| [**Shramii Voice AI Agent**](https://github.com/XCHAUDHARY00/shramii-voice-agent) | Three-agent repair-visit simulator with scheduling, RAG, human handoff, optional local voice mode and 36 automated tests. | LangChain · LangGraph · Gemini · PostgreSQL · MongoDB · LangSmith |
+| [**SkillForge AI**](https://github.com/XCHAUDHARY00/Skillforge-AI) | Career analysis, skill-gap recommendations, mock interviews and GitHub insights with cached AI responses. | Django REST Framework · React · PostgreSQL · Gemini |
+| [**E-Commerce Platform**](https://github.com/XCHAUDHARY00/ecommerce) | Product discovery, authentication, carts, orders and Gemini-powered product Q&A. | Django REST Framework · React · PostgreSQL · Gemini API |
+| [**Personal Portfolio**](https://rajchaudhary.me) · [Repository](https://github.com/XCHAUDHARY00/rajportfolio) | Full-stack portfolio with customizable content and integrated AWS services. | FastAPI · React · AWS SES · DynamoDB |
 
-### Why I Build:
-Clean code. Scalable systems. Real impact.
+## Tech stack
 
-</div>
+**AI Engineering**
 
----
+![LangChain](https://img.shields.io/badge/LangChain-0F766E?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-0F766E?style=flat-square&logo=langgraph&logoColor=white) ![LangSmith](https://img.shields.io/badge/LangSmith-0F766E?style=flat-square&logo=langchain&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini%20API-2563EB?style=flat-square&logo=googlegemini&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square) ![Pydantic](https://img.shields.io/badge/Pydantic-E11D48?style=flat-square&logo=pydantic&logoColor=white)
 
-## 💻 Tech Stack
+**Backend**
 
-### 🔤 Languages
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-0ea5e9?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-a855f7?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/C++-ec4899?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-B91C1C?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-334155?style=flat-square) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 
-### 🎨 Frontend
-<div align="center">
-  <img src="https://img.shields.io/badge/React-06b6d4?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
-  <img src="https://img.shields.io/badge/Tailwind-f43f5e?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/HTML-0ea5e9?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
-  <img src="https://img.shields.io/badge/CSS-a855f7?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/>
-</div>
+**Data & Infrastructure**
 
-### ⚙️ Backend
-<div align="center">
-  <img src="https://img.shields.io/badge/Django-ec4899?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/FastAPI-06b6d4?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/DRF-f43f5e?style=for-the-badge&logo=django&logoColor=white" alt="DRF"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-0ea5e9?style=for-the-badge&logo=api&logoColor=white" alt="REST APIs"/>
-</div>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-### 🗄️ Database & Cache
-<div align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-a855f7?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Redis-ec4899?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-</div>
+**Frontend & Languages**
 
-### 🚀 Deployment
-<div align="center">
-  <img src="https://img.shields.io/badge/Vercel-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-  <img src="https://img.shields.io/badge/Render-f43f5e?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
-</div>
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-CA8A04?style=flat-square&logo=javascript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-### 🛠️ Tools & Version Control
-<div align="center">
-  <img src="https://img.shields.io/badge/Git-0ea5e9?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-a855f7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Postman-ec4899?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-</div>
+## Achievements
 
----
-
-## 🧠 Currently Exploring
-
-<div align="center">
-
-![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-a855f7?style=flat-square)
-![System Design](https://img.shields.io/badge/System%20Design-Advanced%20Architecture-ec4899?style=flat-square)
-![Backend](https://img.shields.io/badge/Advanced%20Backend-Scalable%20Patterns-06b6d4?style=flat-square)
-![AI](https://img.shields.io/badge/AI%20Applications-LLM%20Integration-f43f5e?style=flat-square)
-
-</div>
-
----
-
-## 🔄 Development Workflow
-
-<div align="center">
-
-| | | | |
-|---|---|---|---|
-| 💡 **Idea** | 📐 **Architecture** | ⚙️ **Backend** | 🔌 **REST API** |
-| 🚀 **Ship** | 🌍 **Deployment** | 🎨 **Frontend** | 🗄️ **Database** |
-
-**From concept to production—every step matters.**
-
-</div>
-
----
-
-## 📌 Featured Projects
-
-| Project | Technologies | Description |
-|---------|--------------|-------------|
-| **E-Commerce Platform** | ![Django](https://img.shields.io/badge/Django-0ea5e9?style=flat-square) ![DRF](https://img.shields.io/badge/DRF-a855f7?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ec4899?style=flat-square) ![React](https://img.shields.io/badge/React-06b6d4?style=flat-square) ![Tailwind](https://img.shields.io/badge/Tailwind-f43f5e?style=flat-square) | Full-stack ecommerce application with robust REST API backend, product management, category organization, and seamless frontend/backend integration |
-| **CareerMind AI** | ![Python](https://img.shields.io/badge/Python-0ea5e9?style=flat-square) ![AI](https://img.shields.io/badge/AI-a855f7?style=flat-square) ![APIs](https://img.shields.io/badge/APIs-ec4899?style=flat-square) ![React](https://img.shields.io/badge/React-06b6d4?style=flat-square) | AI-focused career and developer learning platform combining intelligent recommendations with modern web interface |
-| **FarmVaani** | ![React](https://img.shields.io/badge/React-0ea5e9?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-a855f7?style=flat-square) ![APIs](https://img.shields.io/badge/APIs-ec4899?style=flat-square) | AgriTech platform connecting farmers with real-time information and tools |
-| **FixMyArea** | ![Next.js](https://img.shields.io/badge/Next.js-0ea5e9?style=flat-square) ![Maps](https://img.shields.io/badge/Google%20Maps-a855f7?style=flat-square) ![AI](https://img.shields.io/badge/AI-ec4899?style=flat-square) | Civic-tech initiative leveraging geolocation and AI for community problem-solving |
+- IBM SkillsBuild SkillUp Hackathon 2026 — National Finalist, Bengaluru
+- Hacknovate 7.0 — Top 20 teams
+- Microsoft — Python Programming Fundamentals
+- IBM — Web Development Fundamentals
 
 ---
 
@@ -174,33 +98,7 @@ Clean code. Scalable systems. Real impact.
 
 ---
 
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=XCHAUDHARY00&theme=github_dark&no-frame=true&no-bg=true&margin-w=4&column=4&bg_color=0d1117&text_color=0ea5e9)
-
----
-
-## 💭 Developer Philosophy
-
 <div align="center">
-  <h3>Think → Build → Break → Debug → Improve → Ship</h3>
-  <p><strong>Write clean code. Build scalable systems. Ship products that matter.</strong></p>
-</div>
-
----
-
-## 👁️ Profile Views
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=XCHAUDHARY00&color=a855f7&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views Counter"/>
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=a855f7&height=120&section=footer&text=KEEP%20BUILDING.%20KEEP%20LEARNING.%20KEEP%20SHIPPING.&fontSize=16&fontColor=ffffff&animation=fadeIn" width="100%"/>
-</div>
-
-<div align="center">
-  <sub>⭐ If you find this profile interesting, feel free to connect and explore more on my repositories!</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:0F766E,100:0284C7&height=100&section=footer" width="100%" alt="Footer"/>
+  <img src="https://komarev.com/ghpvc/?username=XCHAUDHARY00&color=0F766E&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
 </div>
