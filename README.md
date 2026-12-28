@@ -58,10 +58,10 @@ I'm a third-year B.Tech Computer Science & IT student at Ajay Kumar Garg Enginee
 <div align="center">
 
 ### 📈 Profile Statistics
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=XCHAUDHARY00&theme=github_dark&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&text_color=c9cacc&icon_color=a855f7&title_color=ec4899)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=XCHAUDHARY00&theme=github_dark)
 
-### 🔝 Most Used Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=XCHAUDHARY00&theme=github_dark&layout=compact&hide_border=true&bg_color=0d1117&text_color=c9cacc&title_color=06b6d4)
+### 🔝 Repositories by Language
+![Repositories by language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=XCHAUDHARY00&theme=github_dark)
 
 ### 🔥 Contribution Streak
 ![Streak Stats](https://streak-stats.demolab.com?user=XCHAUDHARY00&theme=github-dark&hide_border=true&background=0d1117&stroke=f43f5e&ring=a855f7&fire=ec4899)
@@ -81,17 +81,17 @@ I'm a third-year B.Tech Computer Science & IT student at Ajay Kumar Garg Enginee
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/XCHAUDHARY00/XCHAUDHARY00/output/github-contribution-grid-snake-dark.svg"
+    srcset="https://raw.githubusercontent.com/XCHAUDHARY00/XCHAUDHARY00/output/dist/github-contribution-grid-snake-dark.svg"
   />
 
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/XCHAUDHARY00/XCHAUDHARY00/output/github-contribution-grid-snake.svg"
+    srcset="https://raw.githubusercontent.com/XCHAUDHARY00/XCHAUDHARY00/output/dist/github-contribution-grid-snake.svg"
   />
 
   <img
     alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/XCHAUDHARY00/XCHAUDHARY00/output/github-contribution-grid-snake.svg"
+    src="https://raw.githubusercontent.com/XCHAUDHARY00/XCHAUDHARY00/output/dist/github-contribution-grid-snake.svg"
     width="100%"
   />
 </picture>
